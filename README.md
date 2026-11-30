@@ -25,7 +25,7 @@ This repository is a comprehensive collection of resources to aid in your prepar
 - [Whizlabs AWS Cloud Practitioner Certification Questions](https://www.whizlabs.com/blog/aws-cloud-practitioner-certification-questions/)
 - [400+ Questions with Answers](https://www.dropbox.com/s/j7iblog487c7pa1/AWS%20Cloud%20Practitioner%20-%20Practice%20Questions.docx?e=1&dl=0)
 - [Quizlet AWS Cloud Practitioner Questions](https://quizlet.com/search?query=aws+cloud+practitioner&type=all&useOriginal=)
-
+- [CloudCert Path – Free CLF-C02 Practice Questions](https://github.com/TBS0011/cloud-practitioner-free-practice-questions)
 ## Study Material
 
 - [Ultimate AWS Certified Cloud Practitioner (CLF-C02) Course](https://youdemy.co/new-ultimate-aws-certified-cloud-practitioner-clf-c02/)
